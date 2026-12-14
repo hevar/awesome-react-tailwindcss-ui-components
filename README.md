@@ -97,6 +97,12 @@ PRs are welcome!
 </details>
 
 <details>
+    <summary><a href="https://snow-ui.holakirr.com/">Snow UI</a> - MIT-licensed React 19 components with Tailwind CSS v4 themes and editable source via shadcn.</summary>
+
+[![github card](https://github-stats.h3.nu/api/pin/?username=holakirr&repo=snow-ui)](https://github.com/holakirr/snow-ui)
+</details>
+
+<details>
     <summary><a href="https://tailblocks.cc/">Tailblocks</a> - Ready-to-use Tailwind CSS blocks</summary>
 
 [![github card](https://github-stats.h3.nu/api/pin/?username=mertJF&repo=tailblocks)](https://github.com/mertJF/tailblocks)
@@ -402,6 +408,29 @@ PRs are welcome!
 ---
 
 <details>
+    <summary><a href="https://snow-ui.holakirr.com/">Snow UI</a> - MIT-licensed React 19 components with Tailwind CSS v4 themes and editable source via shadcn.</summary>
+
+[![github card](https://github-stats.h3.nu/api/pin/?username=holakirr&repo=snow-ui)](https://github.com/holakirr/snow-ui)
+</details>
+
+<div float="left">
+    <img alt="Github stars" src="https://img.shields.io/github/stars/holakirr/snow-ui?style=flat&logo=github&color=blue" />
+    <img alt="Downloads per month" src="https://img.shields.io/npm/dm/%40holakirr%2Fsnow-ui?style=flat&logo=npm&color=blue" />
+    <img alt="Downloads per year" src="https://img.shields.io/npm/dy/%40holakirr%2Fsnow-ui?style=flat&logo=npm&color=blue" />
+    <img alt="Commits per year" src="https://img.shields.io/github/commit-activity/y/holakirr/snow-ui?style=flat&logo=github&color=blue" />
+    <img alt="Created at" src="https://img.shields.io/github/created-at/holakirr/snow-ui?style=flat&logoColor=github&color=blue" />
+    <img alt="Github discussions" src="https://img.shields.io/github/discussions/holakirr/snow-ui?style=flat&logo=github&color=blue" />
+    <img alt="Github Issues" src="https://img.shields.io/github/issues/holakirr/snow-ui?style=flat&logo=github&color=blue" />
+    <img alt="Bundle size min" src="https://img.shields.io/bundlephobia/min/%40holakirr%2Fsnow-ui?style=flat&color=blue" />
+    <img alt="Bundle size minzip" src="https://img.shields.io/bundlephobia/minzip/%40holakirr%2Fsnow-ui?style=flat&color=blue" />
+    <img alt="Version" src="https://img.shields.io/npm/v/%40holakirr%2Fsnow-ui?style=flat&color=blue&logo=npm" />
+    <img alt="Language " src="https://img.shields.io/github/languages/top/holakirr/snow-ui?style=flat&color=blue" />
+    <img alt="Types" src="https://img.shields.io/npm/types/%40holakirr%2Fsnow-ui?style=flat&color=blue&logo=npm" />
+</div>
+
+---
+
+<details>
     <summary><a href="https://tailblocks.cc/">Tailblocks</a> - Ready-to-use Tailwind CSS blocks</summary>
 
 [![github card](https://github-stats.h3.nu/api/pin/?username=mertJF&repo=tailblocks)](https://github.com/mertJF/tailblocks)
@@ -512,6 +541,7 @@ PRs are welcome!
 | **Preline UI**                          | 🆓        | ![GitHub Stars](https://img.shields.io/github/stars/htmlstreamofficial/preline?style=flat&logo=github&color=blue)               | ![Monthly](https://img.shields.io/npm/dm/preline?style=flat&logo=npm&color=blue) ![Yearly](https://img.shields.io/npm/dy/preline?style=flat&logo=npm&color=blue)         | ![GitHub Issues](https://img.shields.io/github/issues/htmlstreamofficial/preline?style=flat&logo=github&color=blue)               | ![Discussions](https://img.shields.io/github/discussions/htmlstreamofficial/preline?style=flat&logo=github&color=blue)               |
 | **Sailboat UI**                         | 🆓        | ![GitHub Stars](https://img.shields.io/github/stars/sailboatui/sailboatui?style=flat&logo=github&color=blue)                    | N/A                                                                                                                                                                      | ![GitHub Issues](https://img.shields.io/github/issues/sailboatui/sailboatui?style=flat&logo=github&color=blue)                    | ![Discussions](https://img.shields.io/github/discussions/sailboatui/sailboatui?style=flat&logo=github&color=blue)                    |
 | **shadcn UI**                           | 🆓        | ![GitHub Stars](https://img.shields.io/github/stars/shadcn-ui/ui?style=flat&logo=github&color=blue)                             | N/A                                                                                                                                                                      | ![GitHub Issues](https://img.shields.io/github/issues/shadcn-ui/ui?style=flat&logo=github&color=blue)                             | ![Discussions](https://img.shields.io/github/discussions/shadcn-ui/ui?style=flat&logo=github&color=blue)                             |
+| **Snow UI**                             | 🆓        | ![GitHub Stars](https://img.shields.io/github/stars/holakirr/snow-ui?style=flat&logo=github&color=blue)                         | ![Monthly](https://img.shields.io/npm/dm/%40holakirr%2Fsnow-ui?style=flat&logo=npm&color=blue) ![Yearly](https://img.shields.io/npm/dy/%40holakirr%2Fsnow-ui?style=flat&logo=npm&color=blue)         | ![GitHub Issues](https://img.shields.io/github/issues/holakirr/snow-ui?style=flat&logo=github&color=blue)                         | ![Discussions](https://img.shields.io/github/discussions/holakirr/snow-ui?style=flat&logo=github&color=blue)                         |
 | **Tailblocks**                          | 🆓        | ![GitHub Stars](https://img.shields.io/github/stars/mertJF/tailblocks?style=flat&logo=github&color=blue)                        | N/A                                                                                                                                                                      | N/A                                                                                                                               | N/A                                                                                                                                  |
 | **TailGrids**                           | 🆓        | ![GitHub Stars](https://img.shields.io/github/stars/TailGrids/tailwind-ui-components?style=flat&logo=github&color=blue)         | ![Monthly](https://img.shields.io/npm/dm/tailgrids?style=flat&logo=npm&color=blue) ![Yearly](https://img.shields.io/npm/dy/tailgrids?style=flat&logo=npm&color=blue)     | ![GitHub Issues](https://img.shields.io/github/issues/TailGrids/tailwind-ui-components?style=flat&logo=github&color=blue)         | ![Discussions](https://img.shields.io/github/discussions/TailGrids/tailwind-ui-components?style=flat&logo=github&color=blue)         |
 | **Tail-kit**                            | 🆓        | ![GitHub Stars](https://img.shields.io/github/stars/Charlie85270/tail-kit?style=flat&logo=github&color=blue)                    | N/A                                                                                                                                                                      | ![GitHub Issues](https://img.shields.io/github/issues/Charlie85270/tail-kit?style=flat&logo=github&color=blue)                    | ![Discussions](https://img.shields.io/github/discussions/Charlie85270/tail-kit?style=flat&logo=github&color=blue)                    |
