@@ -36,6 +36,12 @@ PRs are welcome!
 </details>
 
 <details>
+    <summary><a href="https://heroui-editor.tszones.com/">HeroUI Editor</a> - A rich text editor made of HeroUI v3 components, built on Lexical, with tables, comments and suggested changes.</summary>
+
+[![github card](https://github-stats.h3.nu/api/pin/?username=tszones&repo=heroui-editor)](https://github.com/tszones/heroui-editor)
+</details>
+
+<details>
     <summary><a href="https://www.hyperui.dev/">HyperUI</a> - HyperUI is a collection of free Tailwind CSS components that can be used in your next project.</summary>
 
 [![github card](https://github-stats.h3.nu/api/pin/?username=markmead&repo=hyperui)](https://github.com/markmead/hyperui)
@@ -206,6 +212,28 @@ PRs are welcome!
     <img alt="Version" src="https://img.shields.io/npm/v/flowbite?style=flat&color=blue&logo=npm" />
     <img alt="Language " src="https://img.shields.io/github/languages/top/themesberg/flowbite?style=flat&color=blue" />
     <img alt="Types" src="https://img.shields.io/npm/types/flowbite?style=flat&color=blue&logo=npm" />
+</div>
+
+---
+
+<details>
+    <summary><a href="https://heroui-editor.tszones.com/">HeroUI Editor</a> - A rich text editor made of HeroUI v3 components, built on Lexical, with tables, comments and suggested changes.</summary>
+
+[![github card](https://github-stats.h3.nu/api/pin/?username=tszones&repo=heroui-editor)](https://github.com/tszones/heroui-editor)
+</details>
+
+<div float="left">
+    <img alt="Github stars" src="https://img.shields.io/github/stars/tszones/heroui-editor?style=flat&logo=github&color=blue" />
+    <img alt="Downloads per month" src="https://img.shields.io/npm/dm/heroui-editor?style=flat&logo=npm&color=blue" />
+    <img alt="Downloads per year" src="https://img.shields.io/npm/dy/heroui-editor?style=flat&logo=npm&color=blue" />
+    <img alt="Commits per year" src="https://img.shields.io/github/commit-activity/y/tszones/heroui-editor?style=flat&logo=github&color=blue" />
+    <img alt="Created at" src="https://img.shields.io/github/created-at/tszones/heroui-editor?style=flat&logoColor=github&color=blue" />
+    <img alt="Github discussions" src="https://img.shields.io/github/discussions/tszones/heroui-editor?style=flat&logo=github&color=blue" />
+    <img alt="Github Issues" src="https://img.shields.io/github/issues/tszones/heroui-editor?style=flat&logo=github&color=blue" />
+    <img alt="Bundle size minzip" src="https://img.shields.io/bundlephobia/minzip/heroui-editor?style=flat&color=blue" />
+    <img alt="Version" src="https://img.shields.io/npm/v/heroui-editor?style=flat&color=blue&logo=npm" />
+    <img alt="Language " src="https://img.shields.io/github/languages/top/tszones/heroui-editor?style=flat&color=blue" />
+    <img alt="Types" src="https://img.shields.io/npm/types/heroui-editor?style=flat&color=blue&logo=npm" />
 </div>
 
 ---
@@ -502,6 +530,7 @@ PRs are welcome!
 | **daisyUI**                             | 🆓        | ![GitHub Stars](https://img.shields.io/github/stars/saadeghi/daisyui?style=flat&logo=github&color=blue)                         | ![Monthly](https://img.shields.io/npm/dm/daisyui?style=flat&logo=npm&color=blue) ![Yearly](https://img.shields.io/npm/dy/daisyui?style=flat&logo=npm&color=blue)         | ![GitHub Issues](https://img.shields.io/github/issues/saadeghi/daisyui?style=flat&logo=github&color=blue)                         | ![Discussions](https://img.shields.io/github/discussions/saadeghi/daisyui?style=flat&logo=github&color=blue)                         |
 | **Float UI**                            | 🆓        | ![GitHub Stars](https://img.shields.io/github/stars/MarsX-dev/floatui?style=flat&logo=github&color=blue)                        | N/A                                                                                                                                                                      | ![GitHub Issues](https://img.shields.io/github/issues/MarsX-dev/floatui?style=flat&logo=github&color=blue)                        | ![Discussions](https://img.shields.io/github/discussions/MarsX-dev/floatui?style=flat&logo=github&color=blue)                        |
 | **Flowbite**                            | 🆓        | ![GitHub Stars](https://img.shields.io/github/stars/themesberg/flowbite?style=flat&logo=github&color=blue)                      | ![Monthly](https://img.shields.io/npm/dm/flowbite?style=flat&logo=npm&color=blue) ![Yearly](https://img.shields.io/npm/dy/flowbite?style=flat&logo=npm&color=blue)       | ![GitHub Issues](https://img.shields.io/github/issues/themesberg/flowbite?style=flat&logo=github&color=blue)                      | ![Discussions](https://img.shields.io/github/discussions/themesberg/flowbite?style=flat&logo=github&color=blue)                      |
+| **HeroUI Editor**                      | 🆓        | ![GitHub Stars](https://img.shields.io/github/stars/tszones/heroui-editor?style=flat&logo=github&color=blue)               | ![Monthly](https://img.shields.io/npm/dm/heroui-editor?style=flat&logo=npm&color=blue) ![Yearly](https://img.shields.io/npm/dy/heroui-editor?style=flat&logo=npm&color=blue) | ![GitHub Issues](https://img.shields.io/github/issues/tszones/heroui-editor?style=flat&logo=github&color=blue)                      | ![Discussions](https://img.shields.io/github/discussions/tszones/heroui-editor?style=flat&logo=github&color=blue)                      |
 | **HyperUI**                             | 🆓        | ![GitHub Stars](https://img.shields.io/github/stars/markmead/hyperui?style=flat&logo=github&color=blue)                         | N/A                                                                                                                                                                      | ![GitHub Issues](https://img.shields.io/github/issues/markmead/hyperui?style=flat&logo=github&color=blue)                         | ![Discussions](https://img.shields.io/github/discussions/markmead/hyperui?style=flat&logo=github&color=blue)                         |
 | **Kimia-UI**                            | 🆓        | ![GitHub Stars](https://img.shields.io/github/stars/enochndika/kimia-UI?style=flat&logo=github&color=blue)                      | N/A                                                                                                                                                                      | ![GitHub Issues](https://img.shields.io/github/issues/enochndika/kimia-UI?style=flat&logo=github&color=blue)                      | ![Discussions](https://img.shields.io/github/discussions/enochndika/kimia-UI?style=flat&logo=github&color=blue)                      |
 | **Kutty**                               | 🆓        | ![GitHub Stars](https://img.shields.io/github/stars/praveenjuge/kutty?style=flat&logo=github&color=blue)                        | ![Monthly](https://img.shields.io/npm/dm/kutty?style=flat&logo=npm&color=blue) ![Yearly](https://img.shields.io/npm/dy/kutty?style=flat&logo=npm&color=blue)             | ![GitHub Issues](https://img.shields.io/github/issues/praveenjuge/kutty?style=flat&logo=github&color=blue)                        | ![Discussions](https://img.shields.io/github/discussions/praveenjuge/kutty?style=flat&logo=github&color=blue)                        |
